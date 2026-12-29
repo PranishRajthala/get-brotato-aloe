@@ -190,4 +190,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Brotato · Updated 2026-12-28 · Shared under the MIT License*
+*Brotato · Updated 2026-12-29 · Shared under the MIT License*
